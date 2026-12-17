@@ -2414,6 +2414,7 @@
   "ha-parcel-integrations/ha-usps",
   "ha-parcel-integrations/ha-vinted-go",
   "ha-parcel-integrations/ha-xlcourier",
+  "ha-parcel-integrations/ha-yunexpress",
   "HA-Pulse/home-assistant-global-health-score",
   "ha-securemtr/ha-securemtr",
   "ha-termoweb/ha-termoweb",
